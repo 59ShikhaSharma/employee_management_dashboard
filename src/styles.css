@@ -1,0 +1,177 @@
+/* -------- Global -------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f7fb, #e9eff5);
+  color: #1f2937;
+}
+
+/* -------- Center Layout (Login) -------- */
+.center {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+/* -------- Container -------- */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 24px;
+}
+
+/* -------- Headings -------- */
+h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+h2, h3 {
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+/* -------- Card -------- */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* -------- Inputs -------- */
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* -------- Buttons -------- */
+button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-right: 6px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:secondary {
+  background: #6b7280;
+}
+
+/* -------- Summary -------- */
+.summary {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.summary span {
+  background: #ffffff;
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+  font-weight: 600;
+}
+
+/* -------- Filters -------- */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  max-width: 220px;
+}
+
+/* -------- Table -------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+thead {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+th,
+td {
+  padding: 12px 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+tbody tr:hover {
+  background: #f1f5f9;
+}
+
+td img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* -------- Status -------- */
+.status-active {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.status-inactive {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* -------- Checkbox -------- */
+label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  .summary {
+    flex-direction: column;
+  }
+}
